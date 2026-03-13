@@ -8,3 +8,5 @@ Crie 4 páginas e faça a ligação (links) entre elas. (index.html, contato.htm
 5. No nav crie o menu lateral (com formatação css)
 6. No main coloque section e aside lado a lado
 7. versionar com Git, enviar para GitHub e publicar na Vercel.
+
+https://www.invertexto.com/fatecmarcio
