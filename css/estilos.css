@@ -30,7 +30,7 @@ header .logo img {
   display: flex; /*ativa o flexbox*/
 }
 
-main section {
+main {
   flex: 4;
   background-color: cornflowerblue;
   display: flex;
@@ -102,8 +102,7 @@ aside{
 .menu_lateral a:hover
 {
   background: linear-gradient(
-    135deg,
-    #020617 0%,
+        #020617 0%,
     #020617 10%,
     #0f172a 20%,
     #1e1b4b 45%,
