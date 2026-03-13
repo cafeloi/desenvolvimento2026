@@ -1,0 +1,112 @@
+Body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+   border: 2px solid black; /* largura, estilo e cor */
+    padding: 0px; 
+}
+
+.navbar-topo  {
+  border: 2px solid black; /* largura, estilo e cor */
+    padding: 15px; 
+  background-color: cadetblue;
+  color: black;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  justify-content: space-between;
+}
+
+header .logo img {
+  padding-left: 20px;
+  width: 20%
+}
+
+.conteudo {
+  display: flex; /*ativa o flexbox*/
+}
+
+main section {
+  flex: 4;
+  background-color: cornflowerblue;
+  display: flex;
+}
+
+footer {
+  background-color: crimson;
+  color: blanchedalmond;
+  text-align: center;
+}
+
+header,
+main,
+footer {
+  padding: 20px;
+}
+
+section .main{
+    background-color: blue;
+    padding: 10px;
+    width: 80%;
+    text-align: justify;
+}
+
+aside{
+    background-color: gray;
+    padding: 10px;
+    width: 20%;
+    margin-left: 20px;
+}
+
+.menu_topo{
+  list-style: none;
+  display: flex;
+}
+
+.menu_topo a
+{
+  color:white;
+  font-weight: bold;
+  text-decoration: none;
+}
+.menu_topo a:hover
+{
+  color: blueviolet;
+}
+.menu_lateral
+{
+  flex: 1;
+  background-color: aquamarine;
+}
+.menu_lateral ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu_lateral li
+{
+  border-bottom: 1px solid purple;
+}
+
+.menu_lateral a{
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+.menu_lateral a:hover
+{
+  background: linear-gradient(
+    135deg,
+    #020617 0%,
+    #020617 10%,
+    #0f172a 20%,
+    #1e1b4b 45%,
+    #312e81 100%
+  );
+}
